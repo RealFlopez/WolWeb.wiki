@@ -2,5 +2,5 @@
 Bienvenido a la Wiki
 
 ### Instalación
-[[Instalación](Pasos de instalación)]
+[Instalación](Wiki/Pasos de instalación)
 
