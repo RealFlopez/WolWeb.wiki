@@ -1,4 +1,4 @@
-# Paso 1
-# Paso 2
+###  Paso 1 
+###  Paso 2
 
 luego `npm install`
